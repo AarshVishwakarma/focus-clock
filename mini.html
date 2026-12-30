@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="clock.css"><link rel="stylesheet" href="studio.css">
+<style>body{background:#171719;color:#f2f1eb;display:grid;place-items:center;white-space:pre;text-align:center;font:400 min(8vw,24vh)/1.4 var(--digits)}body[data-type=classic]{font-family:Inter,sans-serif}body[data-type]{font-family:var(--ui)}</style>
+<body><script>
+function typeface(){document.body.dataset.type=localStorage.typeface||'classic'}
+typeface();addEventListener('storage',typeface)
+window.chrome.webview.addEventListener('message',e=>document.body.textContent=e.data)
+</script></body>
+

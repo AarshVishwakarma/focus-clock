@@ -1,0 +1,34 @@
+# Local settings, credentials and user exports
+.env*
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+*.db
+*.sqlite*
+*.csv
+*.ics
+*.json
+Profile/
+backups/
+exports/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build products, local dependencies and third-party recordings
+*.zip
+*.exe
+*.dll
+*.pdb
+*.nupkg
+*.mp3
+/sounds/
+/windows/sdk/
+/windows/release/
+/windows/clock.ico
+/windows/build-id.txt
+/windows/Launcher.cs
+node_modules/

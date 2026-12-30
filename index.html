@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Focus Clock</title>
+<link rel="stylesheet" href="clock.css">
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="tools.css">
+<div id="landscape" aria-hidden="true"></div>
+<button id="leaveZen" hidden>Exit Zen · Esc</button>
+<div id="sessionInfo" hidden></div>
+<main><svg id="ring" viewBox="0 0 200 200" hidden><circle class="track" cx="100" cy="100" r="98" pathLength="200" stroke-dasharray=".01 .99"/><circle class="progressArc" cx="100" cy="100" r="98" stroke="#f1d858" stroke-width="3.7" pathLength="100" transform="rotate(-90 100 100)"/></svg><div id="dial" role="img" aria-label="Analog clock">
+<svg class="face" viewBox="-250 -250 500 500" aria-hidden="true"></svg>
+<i class="hand hourHand"></i><i class="hand minuteHand"></i><i class="hand secondHand"></i>
+<i class="hub"></i><div class="pin"><i></i></div>
+</div><div id="digital" hidden></div><div id="remaining"></div></main>
+<header><button class="round" id="theme" title="Switch theme"></button><div id="profile"><button id="user"></button><small>Track your progress on this device</small></div></header>
+<nav><button class="round" id="share" title="Share your focus"></button><button class="round" id="full" title="Fullscreen"></button></nav>
+<div id="palette" hidden>
+<h3>Clock colors <button id="done">Done</button></h3>
+<label class="typeLabel">Typography<select id="type"><option value="modern">Space Grotesk</option><option value="soft">Rounded · Nunito</option><option value="editorial">Editorial · Fraunces</option><option value="classic">Inter</option></select></label>
+<article><select id="part" aria-label="Color to edit"></select><input id="hex" aria-label="Hex color" maxlength="7" pattern="#[0-9a-fA-F]{6}"></article>
+<div id="disc"><div id="shade"></div><div id="marker"></div></div>
+<article><label for="brightness">Brightness</label><span id="percent"></span></article>
+<input type="range" min="0" max="100" id="brightness">
+<label class="motionChoice"><input type="checkbox" id="tickStyle"> Tick once per second</label>
+<article><div id="swatch"></div><button id="resetOne">Reset color</button><button id="resetAll">Reset theme</button></article>
+</div>
+<div id="hour" class="pill">Focus Hour now <button id="join">Join</button></div>
+<div id="quote">Not here for your attention. Here for your <em>focus</em>.</div>
+<footer><div class="pill" id="mode"><button>ANALOG</button><button>DIGITAL</button></div><div class="pill" id="format"><button>12H</button><button>24H</button></div></footer>
+<aside><div><button class="round" id="mini" title="Open mini clock"></button><button class="round" id="music" title="Ambient sounds"></button><button id="colors" aria-controls="palette" aria-expanded="false" title="Customize clock colors">Customize</button></div></aside>
+<div id="actions"></div>
+<div id="mixer" hidden><h3>Ambient Sounds<button class="close" aria-label="Close">×</button></h3><div id="sounds"></div><label for="volume">♧　Volume<output></output></label><input id="volume" type="range" min="0" max="100"></div>
+<dialog></dialog><div id="notice" hidden></div>
+<dialog id="studio" aria-label="Focus Studio">
+<div class="studioHead"><strong>Focus Studio</strong><button id="studioClose" aria-label="Close Studio">×</button></div>
+<div id="studioTabs"></div><div id="studioPage"></div>
+</dialog>
+<script src="dial.js"></script><script src="app.js"></script><script src="audio.js"></script><script src="colors.js"></script><script src="studio.js"></script><script src="tools.js"></script></html>
+
+
+
