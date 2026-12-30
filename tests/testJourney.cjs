@@ -1,5 +1,5 @@
 const assert=require('node:assert/strict')
-const src=require('fs').readFileSync('tools.js','utf8')
+const src=require('fs').readFileSync('tools.js','utf8').replace(/\r\n/g,'\n')
 const {calculateJourney,civil}=Function(src.slice(src.indexOf('const levels='),src.indexOf('let journey\n')>0?src.indexOf('let journey\n'):src.indexOf('const strip=btn'))+';return {calculateJourney,civil}')()
 const entries=days=>days.map(n=>({seconds:660,ended:+new Date(2026,11,n,13)}))
 const calc=(days,n)=>calculateJourney(entries(days),civil(new Date(2026,11,n)))
